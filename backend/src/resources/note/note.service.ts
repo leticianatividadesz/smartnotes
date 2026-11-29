@@ -1,5 +1,5 @@
 import { PrismaClient, Note } from "../../generated/prisma/client";
-import { CreateNoteDto, UpdateNoteDto } from "./note.types";
+import { CreateNoteDto } from "./note.types";
 
 const prisma = new PrismaClient();
 
@@ -13,13 +13,6 @@ export async function getNoteById(id: string): Promise<Note | null> {
 
 export async function createNote(note: CreateNoteDto): Promise<Note> {
   return await prisma.note.create({ data: note });
-}
-
-export async function updateNote(
-  id: string,
-  note: UpdateNoteDto,
-): Promise<Note> {
-  return await prisma.note.update({ where: { id }, data: note });
 }
 
 export async function deleteNote(id: string): Promise<Note> {
