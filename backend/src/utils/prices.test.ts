@@ -28,3 +28,7 @@ test("rejeita percentual negativo", () => {
 test("rejeita preço negativo", () => {
   expect(() => calcularDesconto(-10, 10)).toThrow(RangeError);
 });
+
+test("aplica 15% de desconto em preço alto", () => {
+  expect(calcularDesconto(1000, 15)).toBe(850);
+});
