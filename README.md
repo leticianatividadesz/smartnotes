@@ -45,6 +45,9 @@ SmartNotes é uma API REST para gerenciar notas pessoais, desenvolvida com Node.
 | Dockerfile (multi-stage) | `backend/Dockerfile` |
 | Arquivos ignorados pelo Docker | `backend/.dockerignore` |
 | Docker Compose | `backend/compose.yml` |
+| Workflows do GitHub Actions | `.github/workflows/` (`print-name.yml`, `quality.yml`, `tests.yml` e `build.yml`) |
+| Testes | `backend/src/utils/prices.test.ts`, `backend/vitest.config.ts` e `backend/.env.tests` |
+| Templates de issue | `.github/ISSUE_TEMPLATE/` (`bug_report.md` e `feature_request.md`) |
 | Linter (ESLint) | `backend/eslint.config.mjs` |
 | Formatador (Prettier) | `backend/.prettierrc` e `backend/.prettierignore` |
 | Arquivos ignorados pelo Git | `.gitignore` e `backend/.gitignore` |
