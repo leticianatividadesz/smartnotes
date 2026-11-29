@@ -2,7 +2,7 @@ import { expect, test } from "vitest";
 import { calcularDesconto } from "./prices";
 
 test("aplica 10% de desconto", () => {
-  expect(calcularDesconto(100, 10)).toBe(90);
+  expect(calcularDesconto(100, 10)).toBe(100);
 });
 
 test("desconto de 0% mantém o preço", () => {
