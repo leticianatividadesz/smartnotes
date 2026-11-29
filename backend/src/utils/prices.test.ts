@@ -32,3 +32,7 @@ test("rejeita preço negativo", () => {
 test("aplica 15% de desconto em preço alto", () => {
   expect(calcularDesconto(1000, 15)).toBe(850);
 });
+
+test("aplica 50% de desconto", () => {
+  expect(calcularDesconto(200, 50)).toBe(90);
+});
