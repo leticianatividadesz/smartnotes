@@ -15,6 +15,13 @@ export async function createNote(note: CreateNoteDto): Promise<Note> {
   return await prisma.note.create({ data: note });
 }
 
+export async function updateNote(
+  id: string,
+  note: CreateNoteDto,
+): Promise<Note> {
+  return await prisma.note.update({ where: { id }, data: note });
+}
+
 export async function deleteNote(id: string): Promise<Note> {
   return await prisma.note.delete({ where: { id } });
 }
