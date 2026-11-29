@@ -23,4 +23,46 @@ jobs:
       - name: Print containers
         run: docker ps
       - name: Run tests
+        id: run-vitest
         run: docker compose exec -T api-tests npm test
+      - name: Copy vitest reports
+        if: failure() && steps.run-vitest.outcome == 'failure'
+        run: docker compose cp api-tests:/app/.vitest ./.vitest
+      - name: Upload vitest reports
+        if: failure() && steps.run-vitest.outcome == 'failure'
+        uses: actions/upload-artifact@v7
+        with:
+          name: report-files
+          path: backend/.vitest
+          include-hidden-files: true
+
+  tests-cross-platform:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v7
+      - name: Install NodeJS
+        uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Run tests
+        id: run-vitest
+        run: npm test
+      - name: Upload vitest reports
+        if: failure() && steps.run-vitest.outcome == 'failure'
+        uses: actions/upload-artifact@v7
+        with:
+          name: report-files-${{ matrix.os }}
+          path: backend/.vitest
+          include-hidden-files: true
