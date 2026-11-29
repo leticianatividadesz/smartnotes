@@ -1,5 +1,10 @@
 import { Request, Response } from "express";
-import { getAllNotes, getNoteById, createNote, deleteNote } from "./note.service";
+import {
+  getAllNotes,
+  getNoteById,
+  createNote,
+  deleteNote,
+} from "./note.service";
 import { isValidNoteBody } from "./note.schema";
 
 const index = async (req: Request, res: Response) => {
