@@ -1,0 +1,12 @@
+name: Imprimir nome
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  print-name:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Imprimir o nome
+        run: echo "Letícia Natividade"
