@@ -51,7 +51,7 @@ SmartNotes é uma API REST para gerenciar notas pessoais, desenvolvida com Node.
 | Linter (ESLint) | `backend/eslint.config.mjs` |
 | Formatador (Prettier) | `backend/.prettierrc` e `backend/.prettierignore` |
 | Arquivos ignorados pelo Git | `.gitignore` e `backend/.gitignore` |
-| Documentação | `README.md` |
+| Documentação | `README.md` e `docs/gerencia-de-mudancas.md` |
 | Scripts de build e execução | `start`, `start:prod`, `dev`, `build`, `lint` e `format` em `backend/package.json` |
 
 ## Observações
