@@ -8,6 +8,12 @@ Os endpoints de notas respondem sob o prefixo `/v1`. O endpoint de saúde fica n
 | --- | --- | --- | --- |
 | GET | `/health` | Informa que a API está no ar (usado pelo healthcheck do Docker Compose) | 200 |
 
+Exemplo de chamada:
+
+```bash
+curl -s localhost:3001/health
+```
+
 Resposta 200:
 
 ```json
