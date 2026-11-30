@@ -26,6 +26,8 @@ Todos os comandos são executados dentro da pasta `backend/`.
    - phpMyAdmin: http://localhost:8080
 5. Para parar e remover os containers: `docker compose down`
 
+> Na primeira execução, aguarde `db` e `api` ficarem `healthy` no `docker compose ps` antes de acessar o `/health`.
+
 ## Descrição
 
 SmartNotes é uma API REST para gerenciar notas pessoais, desenvolvida com Node.js, Express e TypeScript e organizada em rotas separadas.
