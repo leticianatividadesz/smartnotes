@@ -17,3 +17,7 @@ Nos exercícios 3 e 4, alguns pull requests de feature foram abertos com a base 
 Isso mostra a regra do fechamento automático: ele só ocorre quando uma mudança ligada à issue chega à **branch padrão** (`main`). O fluxo correto do Exercício 4 é abrir o PR de feature com a base em `develop`, sem `Closes #N`, deixando a issue aberta, e usar o `Closes #N` apenas no PR da release para a `main`.
 
 Para evitar o erro, deve-se conferir a linha `base: develop` no formulário do PR antes de criá-lo. Nesse projeto, a rota `PUT /v1/notes/:id` chegou à `main` com a versão `0.2.0` e a tag `v0.2.0`, e a `develop` foi realinhada pelo PR #30.
+
+## Observação sobre a autoria dos commits iniciais
+
+Os commits dos exercícios 1 a 8 de Git (do hello world até a resolução do conflito do README) aparecem no histórico com o autor `mariaeduarrda2801-boop`. Isso aconteceu porque o `user.name` e o `user.email` do `git config` do meu computador estavam com a identidade de outra conta, usada em outro trabalho, na época em que esses commits foram feitos. Todo o trabalho foi realizado por mim, e a configuração foi corrigida: os commits seguintes aparecem com o autor `letiszn`. O histórico não foi reescrito, para preservar as tags, a Release e os pull requests.
