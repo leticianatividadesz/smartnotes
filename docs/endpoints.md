@@ -1,6 +1,18 @@
 # Endpoints da API
 
-Todos os endpoints respondem sob o prefixo `/v1`.
+Os endpoints de notas respondem sob o prefixo `/v1`. O endpoint de saúde fica na raiz.
+
+## Saúde: `/health`
+
+| Método | Rota | Descrição | Respostas |
+| --- | --- | --- | --- |
+| GET | `/health` | Informa que a API está no ar (usado pelo healthcheck do Docker Compose) | 200 |
+
+Resposta 200:
+
+```json
+{ "status": "ok" }
+```
 
 ## Notas: `/v1/notes`
 
