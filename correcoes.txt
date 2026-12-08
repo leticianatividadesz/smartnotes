@@ -1,7 +1,7 @@
 CORREÇÃO DOS EXERCÍCIOS - GERÊNCIA DE CONFIGURAÇÃO
 Aluno(a): Leticia de Souza Natividade
 
-Nota obtida no trabalho prático (média das notas dos módulos): 6.25
+Nota obtida no trabalho prático (média das notas dos módulos): 6.50
 
 ======================================================================
 Controle de Versões com Git
@@ -150,7 +150,7 @@ Critério 2: Os testes são executados em máquinas Ubuntu e Windows.
 
 ======================================================================
 Gerenciamento de Mudanças
-Média do módulo: 6.75
+Média do módulo: 7.75
 ======================================================================
 
 Exercício 1
@@ -167,12 +167,12 @@ Critério 2: Os templates foram testados com a abertura de uma issue de cada tip
 
 Exercício 3
 -----------
-Nota: 5.0
-Critério 1: A issue da rota GET /v1/notes/:id não foi registrada corretamente ou a rota não foi implementada.
+Nota: 7.0
+Critério 1: A issue da rota GET /v1/notes/:id foi registrada corretamente e a rota foi implementada.
 Critério 2: A mudança não foi integrada por pull request revisado, com fechamento automático da issue, conforme o enunciado.
 
 Exercício 4
 -----------
-Nota: 5.0
+Nota: 7.0
 Critério 1: A rota PUT /v1/notes/:id não foi desenvolvida e integrada à develop conforme o enunciado.
-Critério 2: A versão 0.2.0 não foi lançada com branch de release, tag anotada e integração na main e na develop.
+Critério 2: A versão 0.2.0 foi lançada com branch de release, tag anotada e integração na main e na develop.
